@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/02c2dd51-517e-41f4-aa7d-ca69fb08ee43
+
 ![Project Banner](images/Project_Banner.png)
 
 # Retrieval-Augmented Generation (RAG) Pipeline & Enterprise e-Learning App
